@@ -5,4 +5,4 @@ Welcome to the wdyd wiki!
 > BPMS Escalation Summary PHP driven HTML email fed by Microsoft SQL server database.
 ___
 
-# BPMS Email
+# [BPMS Email](#BPMS-Email)
